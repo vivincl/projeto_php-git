@@ -1,0 +1,17 @@
+# Força o uso de LF (padrão Linux/Unix) para todos os arquivos de código
+*.php text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+# Trata arquivos de texto comuns e configurações
+*.txt text
+*.md text
+.gitignore text
+# Garante que imagens e arquivos binários não sejam corrompidos pelo Git
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
